@@ -235,7 +235,7 @@ De richtlijnen voor het zelf definiëren van een relatie zijn als volgt:
 
 ## Groepen
 
-Klassen, enumeraties, eigenschappen en instanties kunnen worden gegroepeerd middels `rdfs:Bag` en `rdfs:member`, bijvoorbeeld om te groeperen naar discipline. Een groep:
+Klassen, enumeraties, eigenschappen en instanties kunnen worden gegroepeerd middels `rdfs:Container` en `rdfs:member`, bijvoorbeeld om te groeperen naar discipline. Een groep:
 
 * MOET per taal precies één voorkeursnaam hebben (`skos:prefLabel`);
 * ZOU per taal precies één definitie MOETEN hebben (`skos:definition`). Een groep MOET NIET meer dan één definitie per taal hebben;

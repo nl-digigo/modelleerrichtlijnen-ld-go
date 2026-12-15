@@ -11,8 +11,9 @@ De richtlijnen zijn (vooralsnog) niet normatief; semantische definities en norma
 
 ## Versiehistorie
 
-| Versie    | Naam             | Toelichting                                                                    |
-|-----------|------------------|--------------------------------------------------------------------------------|
-| 20260929  | Concept 02       | Eerste publieke conceptversie van dit document, op basis van het ReSpec-template. |
-| 20261002  | Final 01         | Definitieve versie, aangepast op basis van de review van Concept 02.               |
-| {.data}   |                  |                                                                                |
+| Versie   | Naam               | Toelichting                                                                       |
+|----------|--------------------|-----------------------------------------------------------------------------------|
+| 20260929 | Concept 02         | Eerste publieke conceptversie van dit document, op basis van het ReSpec-template. |
+| 20261002 | Final 01           | Definitieve versie, aangepast op basis van de review van Concept 02.              |
+| 20261016 | Patch correctie 01 | Onjuiste rdfs:Bag veranderd in rdfs:Container (in lijn met NEN2660-2)             |
+| {.data}  |                    |                                                                                   |
